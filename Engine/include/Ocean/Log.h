@@ -1,9 +1,8 @@
 #pragma once
+#include "spdlog/spdlog.h"
 
-#include <spdlog/spdlog.h>
-
-namespace Ocean 
-{
+namespace Ocean {
+    
     class Log 
     {
     public:
@@ -11,11 +10,11 @@ namespace Ocean
         
         static std::shared_ptr<spdlog::logger>& GetEngineLogger() {
             return s_EngineLogger;
-        };
+        }
 
         static std::shared_ptr<spdlog::logger>& GetClientLogger() {
             return s_ClientLogger;
-        };
+        }
 
         static void Shutdown();
     private:

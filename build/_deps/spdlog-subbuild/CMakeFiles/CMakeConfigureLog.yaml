@@ -4,7 +4,7 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
       - "CMakeLists.txt:16 (project)"
     mode: "program"
     variable: "CMAKE_UNAME"
@@ -20,30 +20,40 @@ events:
     names:
       - "uname"
     candidate_directories:
-      - "/app/bin/"
-      - "/usr/bin/"
-      - "/home/Neo/.var/app/com.vscodium.codium/data/node/bin/"
-      - "/home/Neo/.var/app/com.vscodium.codium/data/cargo/bin/"
-      - "/home/Neo/.var/app/com.vscodium.codium/data/python/bin/"
-      - "/bin/"
+      - "/home/harshalp/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/usr/local/sbin/"
       - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/bin/"
     searched_directories:
-      - "/app/bin/uname"
+      - "/home/harshalp/.local/bin/uname"
+      - "/opt/rocm/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
     found: "/usr/bin/uname"
     search_context:
       ENV{PATH}:
-        - "/app/bin"
-        - "/app/bin"
-        - "/app/bin"
+        - "/home/harshalp/.local/bin"
+        - "/opt/rocm/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
         - "/usr/bin"
-        - "/home/Neo/.var/app/com.vscodium.codium/data/node/bin"
-        - "/home/Neo/.var/app/com.vscodium.codium/data/cargo/bin"
-        - "/home/Neo/.var/app/com.vscodium.codium/data/python/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
       - "CMakeLists.txt:16 (project)"
     message: |
-      The system is: Linux - 6.14.6-arch1-Watanare-T2-1-t2 - x86_64
+      The system is: Linux - 7.3.6-1-cachyos - x86_64
 ...
