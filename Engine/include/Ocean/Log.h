@@ -2,9 +2,8 @@
 #include "spdlog/spdlog.h"
 
 namespace Ocean {
-    
-    class Log 
-    {
+
+    class Log {
     public:
         static void Init();
         

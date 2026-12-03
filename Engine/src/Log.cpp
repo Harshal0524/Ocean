@@ -1,7 +1,5 @@
 #include "Ocean/Core/Core.h"
-
 #include <vector>
-
 #include "spdlog/sinks/stdout_color_sinks.h"
 
 
@@ -10,8 +8,7 @@ namespace Ocean {
     std::shared_ptr<spdlog::logger> Log::s_EngineLogger;
     std::shared_ptr<spdlog::logger> Log::s_ClientLogger;
 
-    void Log::Init()
-    {
+    void Log::Init() {
         //setting a patten [mm-dd-yyyy hh:mm:ss.mm err_loged]
         spdlog::set_pattern("%^[%Y-%m-%d %H:%M:%S.%e] %n: %v%$");
 
@@ -40,8 +37,7 @@ namespace Ocean {
         spdlog::register_logger(s_ClientLogger);
     }
 
-    void Log::Shutdown()
-    {
+    void Log::Shutdown() {
         spdlog::shutdown();
         s_EngineLogger.reset();
         s_ClientLogger.reset();
